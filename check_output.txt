@@ -1,0 +1,2 @@
+Lower: 5655 states, minimum scaled slack 38374
+Upper: 262144 states, minimum scaled slack 6090877788
